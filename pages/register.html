@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miguel GPortes</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffffff, #000000);
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        .card {
+            background-color: #e1d8d800;
+            padding: 40px 50px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 25px rgba(255, 255, 255, 0.3);
+            width: 350px;
+            color: rgb(255, 255, 255);
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: rgb(255, 255, 255);
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 15px;
+            justify-content: center
+        }
+        a{
+            color:white;
+        }
+
+        button {
+            width: 60%;
+            padding: 12px;
+            background-color: rgb(0, 0, 0);
+            border: none;
+            border-radius: 8px;
+            color: rgb(255, 255, 255);
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background-color: rgb(200, 200, 200);
+            transform: scale(1.03);
+            cursor: pointer;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>Register</h1>
+
+        <div class="field">
+            <p>Name:</p>
+            <input type="text" id="nameInput" placeholder="Enter your name" required>
+        </div>
+
+        <div class="field">
+            <p>Email:</p>
+            <input type="text" id="emailInput" placeholder="Enter your email" required>
+        </div>
+
+        <div class="field">
+            <p>Password:</p>
+            <input type="password" id="passwordInput" placeholder="Enter your password" required>
+        </div>
+
+        <div class="field">
+            <p>Confirm Password:</p>
+            <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+        </div>
+
+        <button type="submit" id="savebtn">Confirm</button>
+        <button type="submit"><a href="login.html">Login</a></button>
+    </div>
+
+    <script src="/js/register.js"></script>   
+</body>
+</html>
