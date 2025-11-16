@@ -3,23 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/welcome.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <title>Document</title>
 </head>
-<style>
-    body{
-        display: flex;
-        justify-content: center;
-    }
-    h1{
-        color: blue;
-
-    }
-</style>
 <body>
-    <h1>Welcome To-Do App</h1>
-    <section>
-        <h2></h2>
-
+    <h1 class="title">Welcome To-Do App. 📕</h1>
+    <h2 class="title2">My Day. 📱</h2>
+    <section class="sectionTask">
+        <div class="input-row">
+            <p>Add your task</p>
+            <input type="text" id="addInput" placeholder="Add one Task" required>
+            <p>Description</p>
+            <input type="text" id="descriptionInput" placeholder="Description" required>
+            <button type="submit" class="btnAdd"><i class="bi bi-plus-lg"></i></button>
+        </div>
     </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
